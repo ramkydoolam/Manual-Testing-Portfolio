@@ -1,4 +1,4 @@
-# Calculator App: Test Report
+# Smart Calculator App: Test Report
 
 ## Round 1 Testing
 
