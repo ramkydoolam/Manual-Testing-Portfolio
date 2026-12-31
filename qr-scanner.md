@@ -1,4 +1,4 @@
-# QR Scanner: Test Report
+# Smart QR Scanner: Test Report
 
 ## QR Scanner Testing
 
